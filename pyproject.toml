@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dlut-login"
+version = "0.1.0"
+description = "大连理工大学 CAS 统一身份认证客户端"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["httpx[socks]>=0.28,<1", "publicsuffixlist>=1.0"]
+
+[tool.setuptools]
+packages = ["dlut_login"]
